@@ -1,0 +1,151 @@
+/* Shared page layout and controls */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  color: #221e25;
+  background: #fffbf4;
+  font: 1rem/1.65 "Segoe UI", Arial, sans-serif;
+}
+.portfolio, .site-footer {
+  max-width: 70rem;
+  margin: auto;
+  padding: 1rem clamp(.5rem, 3vw, 2rem);
+}
+h1, h2, h3, p { margin-top: 0; }
+a, summary { color: #24595e; }
+a { text-underline-offset: .2em; }
+summary { cursor: pointer; font-weight: 700; }
+details[open] summary { margin-bottom: .5rem; }
+:focus-visible { outline: 3px solid #a44d00; outline-offset: 4px; }
+button {
+  margin-top: .65rem;
+  padding: .65rem 1rem;
+  border: 0;
+  border-radius: 3px;
+  background: #24595e;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+.eyebrow {
+  margin-bottom: .7rem;
+  font-size: .86rem;
+  font-weight: 750;
+  letter-spacing: .09em;
+}
+.site-footer { padding-bottom: 2rem; }
+
+/* Portfolio palette and layout */
+.zine{
+  --black:#221e25;
+  --pink:#f5adc6;
+  --lav:#e6d9ff;
+  --paper:#fffbf4;
+  --acid:#e7ef9f;
+  color:var(--black);
+  background:var(--paper);
+  border:2px solid var(--black)}
+  .z-top{
+    background:#24595e;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    gap:1rem;
+    flex-wrap:wrap;
+    padding:.7rem 1.4rem;
+    font-weight:750;
+    font-size:.86rem;
+    letter-spacing:.06em}
+    .z-top a{
+      color:white}
+      .z-hero{
+        background:var(--pink);
+        border-bottom:2px solid var(--black);
+        padding:clamp(22px,5vw,54px);
+        display:grid;
+        grid-template-columns:1.8fr 1fr;
+        align-items:center;
+        gap:1.5rem}
+        .z-hero h1{
+          font:900 clamp(2rem,7vw,6rem)/.87 Georgia,serif;
+          letter-spacing:-.08em;
+          margin:.4rem 0 1.2rem}
+          .z-hero h1 em{
+            color:#24595e}
+            .z-hero p:last-child{
+              max-width:49ch;
+              margin-bottom:0}
+              .ticket{
+                background:var(--acid);
+                padding:1rem 1.25rem;
+                border:2px dashed var(--black);
+                box-shadow:7px 7px 0 var(--black);
+                transform:rotate(-5deg)}
+                .ticket small,.ticket span{
+                  display:block;
+                  font-size:.76rem;
+                  font-weight:750;
+                  letter-spacing:.07em}
+                  .ticket b{
+                    display:block;
+                    font:900 clamp(1.45rem,3vw,2.7rem)/.95 Georgia,serif;
+                    margin:.75rem 0}
+                    .z-note{
+                      background:#24595e;
+                      color:white;
+                      border:0;
+                      margin:0;
+                      padding:1rem clamp(18px,5vw,54px);
+                      font:italic 1.15rem/1.55 Georgia,serif}
+                      .z-body{
+                        padding:clamp(16px,4vw,36px)}
+                        .z-body>h2{
+                          font:800 clamp(1.6rem,4vw,2.55rem)/1 Georgia,serif;
+                          margin-bottom:1rem}
+                          .z-grid{
+                            display:grid;
+                            grid-template-columns:1fr 1fr;
+                            gap:1rem}
+                            .z-card,.receipt{
+                              padding:1.25rem;
+                              border:2px solid var(--black);
+                              box-shadow:4px 4px 0 var(--black);
+                              min-width:0}
+                              .z-card h3,.receipt h3{
+                                font:800 1.65rem/1.05 Georgia,serif;
+                                margin:0 0 .65rem}
+                                .z-video{
+                                  background:var(--lav)}
+                                  .z-poem{
+                                    background:var(--acid)}
+                                    .z-essay{
+                                      background:#fff}
+                                      .second{
+                                        background:#bee1de}
+                                        .verse{
+                                          font:italic 1.07rem/1.45 Georgia,serif;
+                                          margin-bottom:0}
+                                          .receipt{
+                                            margin:1.25rem 0;
+                                            background:#fff}
+                                            .scene{
+                                              margin:.65rem 0 0}
+                                              .scene-screen{
+                                                background:var(--black);
+                                                color:white;
+                                                min-height:8rem;
+                                                display:grid;
+                                                align-items:center;
+                                                padding:1rem;
+                                                font:700 1.15rem/1.35 Georgia,serif}
+                                                .scene figcaption{
+                                                  font-size:.9rem;
+                                                  margin-top:.4rem}
+                                                  @media(max-width:620px){
+                                                    .z-grid,.z-hero{
+                                                      grid-template-columns:1fr}
+                                                      .ticket{
+                                                        max-width:220px;
+                                                        margin:0 6px 8px}
+                                                      }
